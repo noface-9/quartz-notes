@@ -41,7 +41,7 @@ Traveling to new places far outside our normal experiences can jolt us into reme
 
 > Descartes: It is good to know something of the customs of various peoples, so as to judge our own more soundly and so as not to think that everything that is contrary to our ways is ridiculous and against reason, as those who have seen nothing have a habit of doing.
 
-*Bnefits* - get a more complete picture of the context in which you are operating and where opportunities might be. We all get stuck, frustrated when no one seems to understand us, or angry that we aren’t making progress based on how we understand the world. This is when it is most helpful to remember relativity and refresh our perspective by stepping outside of ourselves for a little bit.
+*Benefits* - get a more complete picture of the context in which you are operating and where opportunities might be. We all get stuck, frustrated when no one seems to understand us, or angry that we aren’t making progress based on how we understand the world. This is when it is most helpful to remember relativity and refresh our perspective by stepping outside of ourselves for a little bit.
 
 ---
 
@@ -203,7 +203,7 @@ Two important aspects:
 Why does some information get disseminated quickly, whereas other times it gets bogged down and seems to go nowhere? Content of the information > environment
 Example of Soviet Union convering my Chernobyl accident leading to so much chaos which could've otherwise been avoided. 
 
-**Tricle up Innovation** - 
+**Trickle up Innovation** - 
 Usefulness of opposing forces like Friction & Viscosity: Organizational Effectiveness. 
 Forces that influence innovation are different for the executive team and the frontline worker. Goal: encourage more innovation on the front lines, then you need to pay attention to what encourags and limits movement in that environment, not in the C-suite. 
 
