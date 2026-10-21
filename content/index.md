@@ -44,3 +44,5 @@ I will breathe life into this repo as it continues to grow with everything I rea
 - **[[books|Books]]**
 - **[[articles|Articles]]**
 - **[[music|Music]]**
+- **[[fitness|Fitness]]**
+- **[[apparel|Apparel]]**
