@@ -1,5 +1,5 @@
 ---
-title: "Unlocking Finance for India's Textile Waste Management"
+title: "Organic Waste Circular Economy for Viksit Bharat"
 ---
 
 ### Analysis
