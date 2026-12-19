@@ -20,6 +20,13 @@ These are books that have shaped my thinking. Rather than writing traditional re
 - [[mental_models_vol2_chemistry|Mental Models Volume 2: Chemistry]]
 - [[mental_models_vol2_biology|Mental Models Volume 2: Biology]]
 - [[mental_models_vol3_systems|Mental Models Volume 3: Systems]]
+- [[mental_models_vol3_mathematics|Mental Models Volume 3: Mathematics]]
+- [[mental_models_vol4_art|Mental Models Volume 4: Art]]
+- [[mental_models_vol4_economics|Mental Models Volume 4: Economics]]
+- [[animation_mechanicsofmotion|Animation: Mechanics of Motion]]
+
+
+
 ---
 
 ## 🧭 Navigation

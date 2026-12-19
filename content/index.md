@@ -46,3 +46,4 @@ I will breathe life into this repo as it continues to grow with everything I rea
 - **[[music|Music]]**
 - **[[fitness|Fitness]]**
 - **[[apparel|Apparel]]**
+- **[[waste_management|Waste Management]]**
