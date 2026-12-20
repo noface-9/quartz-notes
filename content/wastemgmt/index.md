@@ -1,5 +1,5 @@
 ---
-title: "Waste Management 🌏︎"
+title: "Waste Management ♻️"
 ---
 
 ## What is this?
